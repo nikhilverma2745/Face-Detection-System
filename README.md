@@ -31,6 +31,8 @@ Face-Detection-Project/
 └── README.md
 ```
 
+LIVE APP------>>>>>>>>>>>>> https://face-detection-system-ft6zgtham5qjamxnwyxipq.streamlit.app/
+
 ## ⚙️ Installation
 
 ### 1. Clone the repository
